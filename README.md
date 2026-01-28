@@ -9,3 +9,5 @@ Despite this, test players reported enjoying the experience of playing this game
 All assets were drawn by me. 
 The FXGL library was used to build this game:
 http://almasb.github.io/FXGL/
+
+Note: this repository is archived and can not be updated or changed in any way.
